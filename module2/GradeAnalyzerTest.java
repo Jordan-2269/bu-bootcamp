@@ -42,4 +42,10 @@ public class GradeAnalyzerTest {
         ArrayList<Integer> scores = scoresOf(0, 100);
         assertEquals(50.0, GradeAnalyzer.calculateAverage(scores), DELTA);
     }
+
+    @Test
+    void calculateAverage_tenScores_returnsExactAverage() {
+        ArrayList<Integer> scores = scoresOf(88, 92, 76, 45, 100, 63, 81, 57, 94, 72);
+        assertEquals(76.8, GradeAnalyzer.calculateAverage(scores), DELTA);
+    }
 }
